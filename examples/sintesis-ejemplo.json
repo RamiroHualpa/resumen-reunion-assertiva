@@ -1,0 +1,84 @@
+{
+  "titulo": "Seguimiento de la integración con Active Directory",
+  "cliente": "Cliente Demo",
+  "proyecto": "Gobierno de identidades con SailPoint ISC",
+  "fecha_reunion": "2026-12-01",
+  "hora": "10:00 a 11:05",
+  "duracion": "1:05:12",
+  "modalidad": "Microsoft Teams",
+  "objetivo": "Revisar el avance de la integración con Active Directory, acordar el criterio de bajas y planificar las pruebas con el cliente.",
+  "participantes": [
+    {"nombre": "Laura Gómez", "organizacion": "Cliente Demo", "rol": "Responsable de Seguridad de la Información"},
+    {"nombre": "Martín Ruiz", "organizacion": "Cliente Demo", "rol": "Administrador de Active Directory"},
+    {"nombre": "Nombre Apellido", "organizacion": "Assertiva", "rol": "Consultor IAM"},
+    {"nombre": "Sofía Díaz", "organizacion": "Assertiva", "rol": "Líder técnica"}
+  ],
+  "resumen": [
+    "La reunión revisó el estado de la integración de SailPoint ISC con Active Directory del ambiente de pruebas. La agregación de cuentas funciona y la correlación por `employeeID` alcanza al 97 % de las cuentas; el 3 % restante corresponde a cuentas de servicio y a usuarios sin identificador.",
+    "Se resolvió que las bajas deshabilitan la cuenta y la mueven a la unidad organizativa de bajas, sin borrarla, y que las pruebas con el cliente empiezan el 09/12/2026. Queda abierto el tratamiento de las cuentas de servicio, que el cliente confirmará con su equipo de infraestructura."
+  ],
+  "temas": [
+    {
+      "titulo": "Estado de la agregación y la correlación",
+      "resumen": "Se mostró el resultado de la última agregación del ambiente de pruebas.",
+      "puntos": [
+        "La agregación completa tarda unos 12 minutos.",
+        "El 97 % de las cuentas se correlaciona por `employeeID`.",
+        "Las cuentas sin correlación son de servicio o de usuarios sin identificador en el sistema de RR. HH."
+      ],
+      "minuto": "0:04:10"
+    },
+    {
+      "titulo": "Criterio de bajas",
+      "puntos": [
+        "Se evaluaron dos alternativas: borrar la cuenta o deshabilitarla y moverla de unidad organizativa.",
+        "Seguridad de la Información pidió conservar la cuenta por auditoría."
+      ],
+      "minuto": "0:21:30"
+    },
+    {
+      "titulo": "Plan de pruebas",
+      "puntos": [
+        "Se probarán alta, cambio de área y baja con identidades de prueba.",
+        "El cliente aportará cinco identidades de prueba en el sistema de RR. HH."
+      ],
+      "minuto": "0:47:05"
+    }
+  ],
+  "decisiones": [
+    {"id": "D-01", "descripcion": "Las bajas deshabilitan la cuenta de AD y la mueven a la unidad organizativa de bajas; la cuenta no se borra.", "quien": "Laura Gómez", "minuto": "0:26:40", "cita": "preferimos que quede deshabilitada, por auditoría"},
+    {"id": "D-02", "descripcion": "La correlación de cuentas se hace por `employeeID`; no se usa el correo como respaldo.", "quien": "Martín Ruiz y Sofía Díaz", "minuto": "0:12:15"},
+    {"id": "D-03", "descripcion": "Las pruebas con el cliente empiezan el 09/12/2026.", "quien": "Laura Gómez", "minuto": "0:55:20"}
+  ],
+  "tareas": [
+    {"id": "T-01", "descripcion": "Configurar la baja en el ambiente de pruebas (deshabilitar y mover a la unidad organizativa de bajas).", "responsable": "Nombre Apellido", "fecha": "2026-12-05", "minuto": "0:28:05"},
+    {"id": "T-02", "descripcion": "Cargar cinco identidades de prueba en el sistema de RR. HH.", "responsable": "Martín Ruiz", "fecha": "2026-12-04", "minuto": "0:49:30"},
+    {"id": "T-03", "descripcion": "Enviar el documento de casos de prueba para revisión.", "responsable": "Sofía Díaz", "fecha": "2026-12-03", "minuto": "0:52:10"},
+    {"id": "T-04", "descripcion": "Revisar las cuentas sin correlación y marcar las de servicio.", "responsable": "Nombre Apellido", "minuto": "0:16:45", "a_confirmar": true}
+  ],
+  "pendientes": [
+    {"id": "P-01", "descripcion": "Definir cómo se gestionan las cuentas de servicio (fuera de alcance o con un dueño asignado).", "a_cargo": "Laura Gómez", "minuto": "0:18:20"},
+    {"id": "P-02", "descripcion": "Confirmar el nombre exacto de la unidad organizativa de bajas en producción.", "a_cargo": "Martín Ruiz", "minuto": "0:30:55"}
+  ],
+  "riesgos": [
+    {"id": "R-01", "descripcion": "Si las identidades de prueba no están cargadas el 04/12/2026, el inicio de las pruebas se corre.", "impacto": "Atraso del plan de pruebas", "minuto": "0:50:40"},
+    {"id": "R-02", "descripcion": "La estimación de horas de la etapa de pruebas quedó justa.", "impacto": "Interno: revisar la planificación", "minuto": "0:58:00", "interno": true}
+  ],
+  "proximos_pasos": [
+    "Configurar y probar la baja en el ambiente de pruebas.",
+    "Revisar el documento de casos de prueba con el cliente.",
+    {"texto": "Preparar la demo interna del flujo de bajas antes de la sesión con el cliente.", "interno": true}
+  ],
+  "proxima_reunion": "09/12/2026, 10:00, mismo enlace de Teams.",
+  "notas_internas": [
+    "Conviene llevar a la próxima reunión el listado de cuentas sin correlación ya clasificado.",
+    "El cliente mostró apuro por la fecha de pruebas: confirmar disponibilidad del equipo."
+  ],
+  "linea_de_tiempo": [
+    {"minuto": "0:00:00", "evento": "Presentación y objetivo de la reunión."},
+    {"minuto": "0:04:10", "evento": "Resultado de la agregación y la correlación."},
+    {"minuto": "0:21:30", "evento": "Criterio de bajas; decisión D-01."},
+    {"minuto": "0:47:05", "evento": "Plan de pruebas y fechas."},
+    {"minuto": "0:58:00", "evento": "Cierre y próxima reunión."}
+  ]
+}

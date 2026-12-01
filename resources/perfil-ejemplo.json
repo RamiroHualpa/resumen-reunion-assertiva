@@ -1,0 +1,56 @@
+{
+  "version_perfil": 1,
+  "nombre": "Nombre Apellido",
+  "cargo": "Consultor IAM",
+  "empresa": "Assertiva",
+  "documento": {
+    "audiencia": "cliente",
+    "nivel_detalle": "estandar",
+    "secciones": ["resumen", "participantes", "temas", "decisiones", "tareas", "pendientes", "riesgos", "proximos_pasos"],
+    "incluir_minutos": true,
+    "incluir_citas": false,
+    "logo_producto": true,
+    "prefijo_titulo": "Minuta de reunión",
+    "reviso": "",
+    "aprobo": "",
+    "clasificacion": "",
+    "destacar_mis_tareas": true
+  },
+  "texto_para_pegar": {
+    "generar": true,
+    "saludo": "Hola a todos:",
+    "firma": "Nombre Apellido — Consultor IAM, Assertiva"
+  },
+  "transcripcion": {
+    "modelo": "large-v3-turbo",
+    "idioma": "es",
+    "dispositivo": "cpu",
+    "precision": "int8",
+    "hilos": 0,
+    "carpeta_modelos": ""
+  },
+  "salida": {
+    "carpeta": "C:/Minutas",
+    "nombre_archivo": "{fecha} {cliente} - {titulo} v{version}"
+  },
+  "glosario": [
+    {"termino": "SailPoint", "variantes": ["sail point", "seil point"]},
+    {"termino": "NERM", "variantes": ["nerd", "narm", "nerv"]},
+    {"termino": "Entra ID", "variantes": ["entry d", "entraid"]}
+  ],
+  "clientes": {
+    "Cliente Demo": {
+      "generado_para": "Cliente Demo S.A.",
+      "proyecto": "Gobierno de identidades con SailPoint ISC",
+      "reviso": "Nombre del líder técnico",
+      "glosario": [
+        {"termino": "ServiceNow", "variantes": ["service now", "servis nao"]}
+      ]
+    },
+    "Otro Cliente": {
+      "generado_para": "Otro Cliente Ltda.",
+      "logo_producto": false,
+      "audiencia": "interna"
+    }
+  }
+}

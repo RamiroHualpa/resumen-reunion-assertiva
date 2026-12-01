@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+# grabaciones, transcripciones y documentos generados: nunca al repositorio
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.vtt
+*.transcripcion.*
+compacta*.txt
+sintesis.json
+contenido*.json
+texto_para_pegar*.txt
+*.docx
+*.pdf
+*_revision/
+capturas/
+perfil.json

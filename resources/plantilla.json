@@ -1,0 +1,33 @@
+{
+  "empresa": "Assertiva",
+  "linea_de_servicio": "Identidad, Gestión de Acceso y Protección al Perímetro",
+  "logo_empresa": "logo_assertiva.png",
+  "logo_producto": "logo_sailpoint.png",
+  "marca_de_agua": "ASSERTIVA",
+  "marca_de_agua_opacidad": 0.2,
+  "marca_de_agua_rotacion": 308,
+  "fuente": "Noto Sans",
+  "fuente_codigo": "Consolas",
+  "papel_cm": {"ancho": 21.59, "alto": 27.94},
+  "margenes_cm": {"izquierdo": 2.3, "derecho": 2.3, "superior": 3.0, "inferior": 2.3, "encabezado": 0.8, "pie": 1.0},
+  "colores": {
+    "titulo": "2C7FCE",
+    "titulo_oscuro": "0F4761",
+    "cabecera_tabla": "A5C9EB",
+    "borde_tabla": "83CAEB",
+    "borde_encabezado": "0F9ED5",
+    "etiqueta_portada": "C6E0F5",
+    "numero_pagina": "0A1D30",
+    "fila_destacada": "E8F1FA"
+  },
+  "tamanos_pt": {
+    "normal": 10.5,
+    "h1": 16,
+    "h2": 13,
+    "h3": 11.5,
+    "titulo_portada": 28,
+    "linea_servicio": 20,
+    "tabla": 9,
+    "tabla_ancha": 8.5
+  }
+}
